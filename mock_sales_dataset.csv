@@ -1,0 +1,106 @@
+order_id,order_date,region,product_category,product_name,quantity,unit_price,discount_pct
+O001,18-01-2025,South,Laptop,HP Pavilion,4,28603,5
+O002,11-01-2025,South,Laptop,Lenovo IdeaPad,2,70211,15
+O003,18-01-2025,South,Tablet,Galaxy Tab,5,103364,15
+O004,31-01-2025,East,Mobile,iPhone 15,4,149159,10
+O005,08-01-2025,West,Mobile,Galaxy S23,4,53810,
+O006,10-01-2025,North,Laptop,ASUS Vivobook,4,5428,10
+O007,29-01-2025,West,Accessories,Earbuds Pro,5,35765,5
+O008,31-01-2025,East,Tablet,Galaxy Tab,1,16409,10
+O009,04-01-2025,West,Tablet,iPad Air,3,16999,
+O010,28-01-2025,North,Mobile,Galaxy S23,1,116158,15
+O011,25-01-2025,West,Mobile,iPhone 15,4,60388,
+O012,21-01-2025,North,Tablet,Galaxy Tab,5,59892,15
+O013,28-01-2025,West,Accessories,Charger 25W,4,30367,5
+O014,01-01-2025,North,Tablet,Lenovo Tab,4,84004,0
+O015,28-01-2025,North,Tablet,Redmi Pad,3,,5
+O016,06-01-2025,West,,Redmi Pad,1,145693,
+O017,10-01-2025,West,Tablet,Lenovo Tab,1,26228,10
+O018,05-01-2025,East,Mobile,OnePlus 12,2,11108,15
+O019,10-01-2025,East,Mobile,Redmi Note 13,2,126440,5
+O020,23-01-2025,East,Laptop,HP Pavilion,3,14573,10
+O021,12-01-2025,South,Laptop,ASUS Vivobook,4,125100,5
+O022,12-01-2025,East,Tablet,Redmi Pad,1,23705,10
+O023,26-01-2025,East,Accessories,Wireless Mouse,5,110754,15
+O024,18-01-2025,West,Tablet,Lenovo Tab,4,9803,15
+O025,11-01-2025,West,Mobile,OnePlus 12,4,78211,0
+O026,13-01-2025,East,Accessories,Keyboard,2,19739,10
+O027,19-01-2025,North,Accessories,Earbuds Pro,4,39919,0
+O028,26-01-2025,South,Accessories,Charger 25W,5,137235,5
+O029,24-01-2025,North,Accessories,Earbuds Pro,3,,10
+O030,17-01-2025,North,Accessories,Charger 25W,1,130689,5
+O031,09-01-2025,West,Laptop,HP Pavilion,3,82255,0
+O032,20-01-2025,North,Laptop,HP Pavilion,1,37305,0
+O033,03-01-2025,West,Accessories,Earbuds Pro,2,30222,5
+O034,19-01-2025,North,Tablet,Galaxy Tab,3,141036,10
+O035,01-01-2025,East,Tablet,Redmi Pad,1,19428,
+O036,12-01-2025,East,Mobile,Galaxy S23,1,22945,0
+O037,08-01-2025,West,Accessories,Keyboard,1,88241,5
+O038,15-01-2025,North,,Galaxy Tab,5,24185,15
+O039,15-01-2025,South,Tablet,Galaxy Tab,3,117443,
+O040,16-01-2025,East,Tablet,Lenovo Tab,1,32992,0
+O041,08-01-2025,North,Accessories,Earbuds Pro,2,127224,5
+O042,07-01-2025,East,Laptop,HP Pavilion,2,71543,
+O043,01-01-2025,South,Accessories,Wireless Mouse,2,54742,5
+O044,28-01-2025,East,Mobile,OnePlus 12,4,63021,15
+O045,02-01-2025,,Accessories,Keyboard,5,121125,15
+O046,02-01-2025,,Accessories,Earbuds Pro,4,78744,15
+O047,19-01-2025,East,Tablet,Redmi Pad,5,142730,5
+O048,06-01-2025,West,Tablet,Redmi Pad,2,86830,15
+O049,22-01-2025,West,Mobile,iPhone 15,1,,10
+O050,13-01-2025,East,Accessories,Wireless Mouse,5,111777,
+O051,05-01-2025,West,Accessories,Charger 25W,1,119041,5
+O052,14-01-2025,East,Laptop,HP Pavilion,5,95993,0
+O053,27-01-2025,East,Laptop,Lenovo IdeaPad,2,83608,15
+O054,23-01-2025,,Accessories,Wireless Mouse,1,102809,15
+O055,20-01-2025,West,,Keyboard,2,117479,
+O056,25-01-2025,South,Mobile,OnePlus 12,3,131695,15
+O057,02-01-2025,North,Mobile,Galaxy S23,4,83423,5
+O058,26-01-2025,East,Accessories,Earbuds Pro,4,120481,10
+O059,21-01-2025,West,Accessories,Charger 25W,1,52104,10
+O060,27-01-2025,South,Laptop,HP Pavilion,3,119606,15
+O061,24-01-2025,West,Accessories,Keyboard,2,32197,5
+O062,19-01-2025,East,Tablet,Galaxy Tab,3,109346,15
+O063,30-01-2025,South,Accessories,Wireless Mouse,3,32393,15
+O064,05-01-2025,West,Accessories,Wireless Mouse,5,129792,10
+O065,13-01-2025,East,Tablet,Lenovo Tab,4,104856,5
+O066,19-01-2025,West,,OnePlus 12,1,138776,
+O067,09-01-2025,East,Tablet,Redmi Pad,5,65539,5
+O068,18-01-2025,West,Laptop,Dell Inspiron,4,121449,10
+O069,21-01-2025,East,Laptop,HP Pavilion,5,82025,15
+O070,19-01-2025,West,Laptop,HP Pavilion,5,43272,0
+O071,09-01-2025,,Accessories,Wireless Mouse,4,135293,15
+O072,17-01-2025,South,Laptop,ASUS Vivobook,4,117716,15
+O073,21-01-2025,West,Mobile,iPhone 15,3,65745,
+O074,08-01-2025,West,Tablet,Galaxy Tab,1,130550,5
+O075,12-01-2025,East,Mobile,iPhone 15,3,36540,5
+O076,26-01-2025,South,Laptop,Dell Inspiron,2,131136,5
+O077,30-01-2025,North,Laptop,Lenovo IdeaPad,2,17002,0
+O078,19-01-2025,North,Accessories,Charger 25W,1,115351,15
+O079,21-01-2025,South,Tablet,Galaxy Tab,4,93914,0
+O080,16-01-2025,East,,OnePlus 12,2,5846,15
+O081,27-01-2025,West,Tablet,Galaxy Tab,5,113935,10
+O082,05-01-2025,East,Tablet,Redmi Pad,1,63093,5
+O083,29-01-2025,South,Accessories,Charger 25W,5,80744,0
+O084,19-01-2025,,Laptop,Lenovo IdeaPad,2,,10
+O085,20-01-2025,East,Accessories,Charger 25W,5,138351,10
+O086,14-01-2025,East,Tablet,Redmi Pad,5,,10
+O087,13-01-2025,West,Mobile,Redmi Note 13,2,94629,15
+O088,16-01-2025,South,Tablet,Galaxy Tab,4,98715,
+O089,28-01-2025,North,Tablet,iPad Air,4,64274,5
+O090,26-01-2025,South,Accessories,Wireless Mouse,5,52946,5
+O091,28-01-2025,South,Mobile,iPhone 15,1,96166,10
+O092,10-01-2025,South,Laptop,Lenovo IdeaPad,2,138667,10
+O093,27-01-2025,West,Accessories,Charger 25W,5,129752,
+O094,15-01-2025,West,Tablet,Galaxy Tab,3,44350,0
+O095,06-01-2025,West,Tablet,Redmi Pad,4,17008,0
+O096,09-01-2025,South,Accessories,Charger 25W,2,148490,10
+O097,15-01-2025,South,Tablet,iPad Air,4,103044,
+O098,12-01-2025,South,Tablet,iPad Air,3,83983,0
+O099,18-01-2025,South,Accessories,Earbuds Pro,2,58919,15
+O100,10-01-2025,North,Laptop,ASUS Vivobook,2,14189,
+O084,19-01-2025,,Laptop,Lenovo IdeaPad,2,,10
+O054,23-01-2025,,Accessories,Wireless Mouse,1,102809,15
+O071,09-01-2025,,Accessories,Wireless Mouse,4,135293,15
+O046,02-01-2025,,Accessories,Earbuds Pro,4,78744,15
+O045,02-01-2025,,Accessories,Keyboard,5,121125,15
